@@ -1,11 +1,11 @@
 {
-  "versionCode": 23,
-  "versionName": "0.8.5",
+  "versionCode": 24,
+  "versionName": "0.8.6",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "TV: pick any quality with the remote, and Download starts",
-    "Free storage shown in Downloads",
-    "Speak into your phone to type on the TV"
+    "Play on TV: stream a saved video to your Google TV or Chromecast, any size",
+    "Or send a copy to a TV with TV Home; it asks Keep or Delete after",
+    "TV: pick any quality with the remote; free storage in Downloads"
   ]
 }
