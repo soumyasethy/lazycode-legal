@@ -1,11 +1,11 @@
 {
-  "versionCode": 25,
-  "versionName": "0.8.7",
+  "versionCode": 26,
+  "versionName": "0.8.8",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Play on another device: hold a saved video to stream it to a TV or Chromecast on your Wi-Fi",
-    "Shows only when a device is found; off Wi-Fi it stays hidden",
-    "Send a copy to a TV with TV Home; it asks Keep or Delete after"
+    "Play on another device: stream a saved video to a TV or Chromecast on your Wi-Fi",
+    "Too big to send a copy? Grab offers to stream it instead",
+    "The TV asks to allow your phone by its name"
   ]
 }
