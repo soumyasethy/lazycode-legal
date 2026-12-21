@@ -1,11 +1,11 @@
 {
-  "versionCode": 21,
-  "versionName": "0.8.3",
+  "versionCode": 22,
+  "versionName": "0.8.4",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Address bar: clean white or black outline when you type",
-    "Mic on the left, Paste on the right",
+    "TV: speak into your phone to type in the address bar (spaces kept)",
+    "Address bar: clean outline, mic left, Paste right",
     "Recent and close line up with the bar's edges"
   ]
 }
