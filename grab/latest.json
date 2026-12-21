@@ -1,12 +1,11 @@
 {
-  "versionCode": 18,
-  "versionName": "0.8.0",
+  "versionCode": 19,
+  "versionName": "0.8.1",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Address bar opens ready to type; the mic listens only when you tap it",
-    "Paste on the left, mic on the right",
-    "New menu key next to Tabs, there while you type",
-    "Close button sits on the Recent row"
+    "TV: voice search works through the remote's mic (Voice key or the remote mic button)",
+    "TV: close button on the Recent row",
+    "Address bar opens ready to type; paste left, mic right, menu key while typing"
   ]
 }
