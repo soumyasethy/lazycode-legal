@@ -1,11 +1,11 @@
 {
-  "versionCode": 19,
-  "versionName": "0.8.1",
+  "versionCode": 21,
+  "versionName": "0.8.3",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "TV: voice search works through the remote's mic (Voice key or the remote mic button)",
-    "TV: close button on the Recent row",
-    "Address bar opens ready to type; paste left, mic right, menu key while typing"
+    "Address bar: clean white or black outline when you type",
+    "Mic on the left, Paste on the right",
+    "Recent and close line up with the bar's edges"
   ]
 }
