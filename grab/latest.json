@@ -1,0 +1,11 @@
+{
+  "versionCode": 16,
+  "versionName": "0.7.8",
+  "minVersionCode": 0,
+  "minEngine": 150,
+  "notes": [
+    "Updates inside the app: see what's new, update in the background, restart when ready",
+    "Safer browsing: Google Safe Browsing warns before phishing and malware sites",
+    "Tells you when the browser engine needs a security update"
+  ]
+}
