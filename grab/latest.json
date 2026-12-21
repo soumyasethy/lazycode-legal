@@ -1,11 +1,11 @@
 {
-  "versionCode": 22,
-  "versionName": "0.8.4",
+  "versionCode": 23,
+  "versionName": "0.8.5",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "TV: speak into your phone to type in the address bar (spaces kept)",
-    "Address bar: clean outline, mic left, Paste right",
-    "Recent and close line up with the bar's edges"
+    "TV: pick any quality with the remote, and Download starts",
+    "Free storage shown in Downloads",
+    "Speak into your phone to type on the TV"
   ]
 }
