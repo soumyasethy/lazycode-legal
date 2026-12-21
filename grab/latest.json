@@ -1,11 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.8.8",
+  "versionCode": 27,
+  "versionName": "0.8.9",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": [
-    "Play on another device: stream a saved video to a TV or Chromecast on your Wi-Fi",
-    "Too big to send a copy? Grab offers to stream it instead",
-    "The TV asks to allow your phone by its name"
-  ]
+  "notes": "Streaming to a TV now starts reliably, and your phone shows Pause, Play and Stop while it plays."
 }
