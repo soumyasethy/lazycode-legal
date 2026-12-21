@@ -1,11 +1,11 @@
 {
-  "versionCode": 24,
-  "versionName": "0.8.6",
+  "versionCode": 25,
+  "versionName": "0.8.7",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Play on TV: stream a saved video to your Google TV or Chromecast, any size",
-    "Or send a copy to a TV with TV Home; it asks Keep or Delete after",
-    "TV: pick any quality with the remote; free storage in Downloads"
+    "Play on another device: hold a saved video to stream it to a TV or Chromecast on your Wi-Fi",
+    "Shows only when a device is found; off Wi-Fi it stays hidden",
+    "Send a copy to a TV with TV Home; it asks Keep or Delete after"
   ]
 }
