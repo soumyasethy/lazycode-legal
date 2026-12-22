@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "0.9.20",
+  "versionCode": 50,
+  "versionName": "0.9.21",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Open app now works on Netflix and other sites whose app accepts only some of the site's pages. If the app can't open the exact page, it opens on its first screen."
+  "notes": "YouTube fixes: Shorts no longer turn black after a swipe, ads are gone from the Shorts feed, and YouTube's home page no longer opens a video by itself."
 }
