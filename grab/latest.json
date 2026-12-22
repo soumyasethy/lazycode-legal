@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "0.9.25",
+  "versionCode": 55,
+  "versionName": "0.9.26",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "The video player keeps the picture clear when you hold the phone upright: buttons sit above and below it, with speed one tap away. Swipes and volume buttons now move slim brightness and volume bars. On TV, the remote works again in videos played from the download sheet."
+  "notes": "Settings are redesigned, with an icon on every button. The look can now switch by itself: light by day, dark at night, or as your device is set. The start page fits when you hold the phone sideways, also with the keyboard open. On TV, it is easier to see what is selected."
 }
