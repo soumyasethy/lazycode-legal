@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.9.6",
+  "versionCode": 35,
+  "versionName": "0.9.7",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Videos that kept loading at 0:00 now play. Floating video window you can move and resize, back button in the player, screen rotation lock, Downloads search and sort, file location with copy, web videos open in Grab's player when you press play."
+  "notes": "Pages no longer jump when you tap them: the status bar stays upright, only the bottom bar hides."
 }
