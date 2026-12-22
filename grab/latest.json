@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "0.9.21",
+  "versionCode": 51,
+  "versionName": "0.9.22",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "YouTube fixes: Shorts no longer turn black after a swipe, ads are gone from the Shorts feed, and YouTube's home page no longer opens a video by itself."
+  "notes": "Tapping Download again on a video you already have, or are already downloading, now warns you first. You can play it, resume it, or download it again on purpose."
 }
