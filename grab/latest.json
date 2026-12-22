@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "0.9.14",
+  "versionCode": 43,
+  "versionName": "0.9.15",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "The status bar now runs into see-through page headers (like YouTube's), even over a playing video. Plus 0.9.13: new player with title page, Clip a moment, My list with Resume, Rename, Delete, and Hide this for banners."
+  "notes": "The address bar now takes on each site's look: a slimmer address, its own black-or-white download button, Back only when there is somewhere to go back to, one smooth loading fill, and status bar icons that always stand out."
 }
