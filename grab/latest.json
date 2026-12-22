@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "0.9.18",
+  "versionCode": 48,
+  "versionName": "0.9.19",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "In Shorts and Reels, swiping down now plays the previous video. The page reloads only on a long pull or quick flick at the very top. On TV the menu is two rows, the close button works with the remote, and there is a Reload page button. Back closes any open pop-up."
+  "notes": "Swipe left to right anywhere on a page to go back, right to left to go forward. Refresh needs a longer pull, and never starts by mistake in Shorts. No more black line above Shorts, and captions no longer sit under the YouTube logo. The menu starts with Reload page."
 }
