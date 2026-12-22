@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "0.9.15",
+  "versionCode": 44,
+  "versionName": "0.9.16",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "The address bar now takes on each site's look: a slimmer address, its own black-or-white download button, Back only when there is somewhere to go back to, one smooth loading fill, and status bar icons that always stand out."
+  "notes": "Fewer pop-ups on video sites. Hide this now removes a whole pop-up. On TV, the remote types into web pages."
 }
