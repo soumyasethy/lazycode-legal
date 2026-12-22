@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "0.9.16",
+  "versionCode": 46,
+  "versionName": "0.9.17",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Fewer pop-ups on video sites. Hide this now removes a whole pop-up. On TV, the remote types into web pages."
+  "notes": "On TV, the arrows now swipe: up and down move through Shorts and Reels, and the next one plays by itself. Press Back on any video for swipes, hold OK for the pointer. Open app opens the same video in the site's app. Sign in with Google and bank payment windows now open."
 }
