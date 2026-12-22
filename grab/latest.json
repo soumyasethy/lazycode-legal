@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "0.9.17",
+  "versionCode": 47,
+  "versionName": "0.9.18",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "On TV, the arrows now swipe: up and down move through Shorts and Reels, and the next one plays by itself. Press Back on any video for swipes, hold OK for the pointer. Open app opens the same video in the site's app. Sign in with Google and bank payment windows now open."
+  "notes": "In Shorts and Reels, swiping down now plays the previous video. The page reloads only on a long pull or quick flick at the very top. On TV the menu is two rows, the close button works with the remote, and there is a Reload page button. Back closes any open pop-up."
 }
