@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "0.9.22",
+  "versionCode": 52,
+  "versionName": "0.9.23",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Tapping Download again on a video you already have, or are already downloading, now warns you first. You can play it, resume it, or download it again on purpose."
+  "notes": "On TV: new App mode, in the menu, moves an outline between links with the arrow keys, so you don't need the pointer. Hold Back for the menu bar. Tabs are smaller, five in a row, and holding OK closes one. The player, Downloads and menus work fully with the remote. Downloads use less space while saving, and warn you when there isn't enough room."
 }
