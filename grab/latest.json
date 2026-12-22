@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "0.9.11",
+  "versionCode": 42,
+  "versionName": "0.9.14",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Ads are now blocked on every website, not only pop-ups. You can switch it off from the page menu."
+  "notes": "The status bar now runs into see-through page headers (like YouTube's), even over a playing video. Plus 0.9.13: new player with title page, Clip a moment, My list with Resume, Rename, Delete, and Hide this for banners."
 }
