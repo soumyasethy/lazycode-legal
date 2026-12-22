@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "0.9.7",
+  "versionCode": 36,
+  "versionName": "0.9.8",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Pages no longer jump when you tap them: the status bar stays upright, only the bottom bar hides."
+  "notes": "Tap a page to read full screen: the address bar folds into a small round button in the corner and grows back when you tap it."
 }
