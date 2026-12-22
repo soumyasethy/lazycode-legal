@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.9.10",
+  "versionCode": 39,
+  "versionName": "0.9.11",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "The corner button steps up out of the way when a video's controls are under it."
+  "notes": "Ads are now blocked on every website, not only pop-ups. You can switch it off from the page menu."
 }
