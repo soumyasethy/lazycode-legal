@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "0.9.19",
+  "versionCode": 49,
+  "versionName": "0.9.20",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Swipe left to right anywhere on a page to go back, right to left to go forward. Refresh needs a longer pull, and never starts by mistake in Shorts. No more black line above Shorts, and captions no longer sit under the YouTube logo. The menu starts with Reload page."
+  "notes": "Open app now works on Netflix and other sites whose app accepts only some of the site's pages. If the app can't open the exact page, it opens on its first screen."
 }
