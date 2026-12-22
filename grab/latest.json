@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.9.4",
+  "versionCode": 34,
+  "versionName": "0.9.6",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "New video player: brightness and volume swipes, double tap to skip, hold for 2x, speed, lock, popup, capture and GIF. Web videos open in it when you go full screen."
+  "notes": "Videos that kept loading at 0:00 now play. Floating video window you can move and resize, back button in the player, screen rotation lock, Downloads search and sort, file location with copy, web videos open in Grab's player when you press play."
 }
