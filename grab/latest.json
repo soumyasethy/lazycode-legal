@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "0.9.3",
+  "versionCode": 32,
+  "versionName": "0.9.4",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "TV remote: time and a slider to move through the video, back and forward 10 s, mute and volume. Tap the TV bar to open it."
+  "notes": "New video player: brightness and volume swipes, double tap to skip, hold for 2x, speed, lock, popup, capture and GIF. Web videos open in it when you go full screen."
 }
