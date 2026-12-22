@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "0.9.8",
+  "versionCode": 37,
+  "versionName": "0.9.9",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Tap a page to read full screen: the address bar folds into a small round button in the corner and grows back when you tap it."
+  "notes": "The address bar now folds and unfolds with your finger as you scroll, then settles open or into the corner button."
 }
