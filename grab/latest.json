@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "0.9.24",
+  "versionCode": 54,
+  "versionName": "0.9.25",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Save downloads to a pen drive: plug it in, then pick it in the download sheet or in Settings under Save to. Grab remembers your choice. With no pen drive plugged in, downloads go to the phone or TV as before. Pull it out during a download and the download waits until you plug it back in."
+  "notes": "The video player keeps the picture clear when you hold the phone upright: buttons sit above and below it, with speed one tap away. Swipes and volume buttons now move slim brightness and volume bars. On TV, the remote works again in videos played from the download sheet."
 }
