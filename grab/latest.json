@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "0.9.9",
+  "versionCode": 38,
+  "versionName": "0.9.10",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "The address bar now folds and unfolds with your finger as you scroll, then settles open or into the corner button."
+  "notes": "The corner button steps up out of the way when a video's controls are under it."
 }
