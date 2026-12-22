@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "0.9.0",
+  "versionCode": 29,
+  "versionName": "0.9.1",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Control the TV from your notification and lock screen: Pause, Mute and Stop. The TV bar folds to a small tab and comes back after Grab is closed."
+  "notes": "TV streaming keeps going after Grab is swiped away. Mute and Stop on Samsung media cards. Drag the folded TV tab up or down."
 }
