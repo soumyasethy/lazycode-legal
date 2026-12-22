@@ -1,7 +1,7 @@
 {
-  "versionCode": 55,
-  "versionName": "0.9.26",
+  "versionCode": 56,
+  "versionName": "0.9.27",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Settings are redesigned, with an icon on every button. The look can now switch by itself: light by day, dark at night, or as your device is set. The start page fits when you hold the phone sideways, also with the keyboard open. On TV, it is easier to see what is selected."
+  "notes": "On YouTube video pages, the download button now tells you the video can't be saved, instead of offering its thumbnails. The floating button and links shared to Grab say the same."
 }
