@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "0.9.32",
+  "versionCode": 62,
+  "versionName": "0.9.33",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Tall videos always fill the screen. Before, a slow-loading one could play tiny in the top left corner."
+  "notes": "Playing on a TV starts faster and keeps going when you close Grab. Clear messages when a video can't play."
 }
