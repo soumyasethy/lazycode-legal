@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "0.9.29",
+  "versionCode": 59,
+  "versionName": "0.9.30",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "The message shown while a full-page screenshot is taken can now be read in the light look too."
+  "notes": "The playing notification now shows only for a video you can hear. Silent preview clips on a page no longer put up a notification that does nothing."
 }
