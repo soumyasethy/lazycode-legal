@@ -1,7 +1,7 @@
 {
-  "versionCode": 60,
-  "versionName": "0.9.31",
+  "versionCode": 61,
+  "versionName": "0.9.32",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Play any website video on your TV: tap the cast button in the player. Download is now in the full-screen player too, and scrolling up always brings the address bar back."
+  "notes": "Tall videos always fill the screen. Before, a slow-loading one could play tiny in the top left corner."
 }
