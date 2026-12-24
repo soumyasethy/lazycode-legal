@@ -3,5 +3,9 @@
   "versionName": "0.9.33",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "Playing on a TV starts faster and keeps going when you close Grab. Clear messages when a video can't play."
+  "notes": [
+    "Playing on a TV starts faster and keeps going when you close Grab",
+    "After Stop, your phone carries on from the TV's place",
+    "Clear messages when a video can't play or the internet drops"
+  ]
 }
