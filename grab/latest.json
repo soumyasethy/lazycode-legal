@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "0.9.27",
+  "versionCode": 57,
+  "versionName": "0.9.28",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "On YouTube video pages, the download button now tells you the video can't be saved, instead of offering its thumbnails. The floating button and links shared to Grab say the same."
+  "notes": "The video in your notifications now does what you tell it: pause and play always work, a new Close button stops it, and a paused one can be swiped away. It also goes away by itself when you leave the page."
 }
