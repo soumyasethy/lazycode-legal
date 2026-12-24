@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "0.9.30",
+  "versionCode": 60,
+  "versionName": "0.9.31",
   "minVersionCode": 0,
   "minEngine": 150,
-  "notes": "The playing notification now shows only for a video you can hear. Silent preview clips on a page no longer put up a notification that does nothing."
+  "notes": "Play any website video on your TV: tap the cast button in the player. Download is now in the full-screen player too, and scrolling up always brings the address bar back."
 }
