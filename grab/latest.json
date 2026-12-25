@@ -1,12 +1,10 @@
 {
-  "versionCode": 68,
-  "versionName": "0.9.39",
+  "versionCode": 69,
+  "versionName": "0.9.40",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Copy link: copy or share the real link of a video, and get it back for anything in Downloads",
-    "Open a video link from another app, or paste one, and it plays right away",
-    "Plays WMV, old FLV, MPG, RM, ASF, ProRes and more, with DTS and TrueHD sound, on phone and TV",
-    "On a phone the extra formats are fetched once, when first needed"
+    "Open videos from your file manager in Grab: choose \"Open with\", then Grab",
+    "Video links from other apps can be opened in Grab too, like in any video player"
   ]
 }
