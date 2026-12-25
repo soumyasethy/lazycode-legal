@@ -1,10 +1,12 @@
 {
-  "versionCode": 66,
-  "versionName": "0.9.37",
+  "versionCode": 67,
+  "versionName": "0.9.38",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Private tabs: a video from a private tab never comes back after Grab was closed",
-    "Your other videos come back where you left them if the TV or phone closed Grab"
+    "Plays videos from sites that hide what kind of stream they use",
+    "New: DASH and SmoothStreaming videos play; DASH ones download too",
+    "AVI, FLV and other older files on pages are found and keep their own type when saved",
+    "When a video can't play, Close is always in view and Grab says why"
   ]
 }
