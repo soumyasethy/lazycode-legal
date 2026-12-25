@@ -1,11 +1,11 @@
 {
-  "versionCode": 64,
-  "versionName": "0.9.35",
+  "versionCode": 65,
+  "versionName": "0.9.36",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Torrents: open a magnet link or torrent file, pick the files, and watch while they download",
-    "Whatever part of a video has loaded plays again at once, forward and back",
-    "The bar shows exactly which parts are loaded"
+    "Your video comes back where you left it if the TV or phone closed Grab in the background",
+    "Links from other apps show at once, even when a video was open",
+    "Lighter on the TV while a video plays"
   ]
 }
