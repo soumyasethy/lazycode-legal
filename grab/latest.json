@@ -1,11 +1,10 @@
 {
-  "versionCode": 65,
-  "versionName": "0.9.36",
+  "versionCode": 66,
+  "versionName": "0.9.37",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Your video comes back where you left it if the TV or phone closed Grab in the background",
-    "Links from other apps show at once, even when a video was open",
-    "Lighter on the TV while a video plays"
+    "Private tabs: a video from a private tab never comes back after Grab was closed",
+    "Your other videos come back where you left them if the TV or phone closed Grab"
   ]
 }
