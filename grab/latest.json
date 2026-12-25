@@ -1,10 +1,11 @@
 {
-  "versionCode": 69,
-  "versionName": "0.9.40",
+  "versionCode": 70,
+  "versionName": "0.9.41",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Open videos from your file manager in Grab: choose \"Open with\", then Grab",
-    "Video links from other apps can be opened in Grab too, like in any video player"
+    "TV recordings (TS videos): skipping works, and they open again where you left off",
+    "Removing a pen drive while its video plays no longer closes Grab",
+    "\"Open with\" now offers Grab for RM, RMVB, VOB, DivX and OGM videos too"
   ]
 }
