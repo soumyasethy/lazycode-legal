@@ -1,12 +1,11 @@
 {
-  "versionCode": 63,
-  "versionName": "0.9.34",
+  "versionCode": 64,
+  "versionName": "0.9.35",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Faster downloads, most on sites that limit each connection",
-    "Mute a tab from the menu, or with the speaker on the tab",
-    "Choose several tabs and close them together",
-    "Unused tabs go to sleep, so Grab needs less memory"
+    "Torrents: open a magnet link or torrent file, pick the files, and watch while they download",
+    "Whatever part of a video has loaded plays again at once, forward and back",
+    "The bar shows exactly which parts are loaded"
   ]
 }
