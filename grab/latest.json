@@ -1,11 +1,12 @@
 {
-  "versionCode": 62,
-  "versionName": "0.9.33",
+  "versionCode": 63,
+  "versionName": "0.9.34",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Playing on a TV starts faster and keeps going when you close Grab",
-    "After Stop, your phone carries on from the TV's place",
-    "Clear messages when a video can't play or the internet drops"
+    "Faster downloads, most on sites that limit each connection",
+    "Mute a tab from the menu, or with the speaker on the tab",
+    "Choose several tabs and close them together",
+    "Unused tabs go to sleep, so Grab needs less memory"
   ]
 }
