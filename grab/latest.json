@@ -1,12 +1,12 @@
 {
-  "versionCode": 73,
-  "versionName": "0.9.44",
+  "versionCode": 78,
+  "versionName": "0.9.49",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Player: short videos, reels and talks keep playing instead of pausing; the film plays first when a page shows an advert before it.",
-    "Next and Previous work on YouTube without doubled keys and cover nothing.",
-    "Links that open a new tab show the address and a loading sign at once.",
-    "Private folder and big libraries open at once. Menus and Settings read correctly in every language."
+    "Grab looks the same on every phone: small phones now show the same screens as large ones.",
+    "Buttons, settings and their descriptions fit on one line.",
+    "Short sheets have a round close button outside and one clear main button. The app update sheet is shorter too.",
+    "Nothing is written on the video any more: what plays next is shown below the player."
   ]
 }
