@@ -1,11 +1,12 @@
 {
-  "versionCode": 70,
-  "versionName": "0.9.41",
+  "versionCode": 73,
+  "versionName": "0.9.44",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "TV recordings (TS videos): skipping works, and they open again where you left off",
-    "Removing a pen drive while its video plays no longer closes Grab",
-    "\"Open with\" now offers Grab for RM, RMVB, VOB, DivX and OGM videos too"
+    "Player: short videos, reels and talks keep playing instead of pausing; the film plays first when a page shows an advert before it.",
+    "Next and Previous work on YouTube without doubled keys and cover nothing.",
+    "Links that open a new tab show the address and a loading sign at once.",
+    "Private folder and big libraries open at once. Menus and Settings read correctly in every language."
   ]
 }
