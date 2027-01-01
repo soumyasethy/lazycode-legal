@@ -1,12 +1,16 @@
 {
-  "versionCode": 78,
-  "versionName": "0.9.49",
+  "versionCode": 79,
+  "versionName": "0.9.50",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Grab looks the same on every phone: small phones now show the same screens as large ones.",
-    "Buttons, settings and their descriptions fit on one line.",
-    "Short sheets have a round close button outside and one clear main button. The app update sheet is shorter too.",
-    "Nothing is written on the video any more: what plays next is shown below the player."
-  ]
+    "Auto scroll: Shorts, Reels and other swipe feeds move to the next video by themselves, in Grab it and over other apps.",
+    "Previous, Auto scroll and Next now sit beside the address bar, so the video keeps the whole screen.",
+    "Blocked sites open more reliably: Secure DNS now also works when you arrive from a search result.",
+    "The floating Grab it button is easier to turn on, with a spoken guide (Samsung phones too), and you can size it, tuck it at the edge or drop it anywhere."
+  ],
+  "certSha256": "3F:24:E3:2F:A7:65:AB:95:AF:7D:6C:10:A1:D0:3A:F3:E7:5A:FE:C8:A4:F2:19:12:CD:0F:FA:32:46:41:8D:6C",
+  "size": 97044852,
+  "date": "2027-01-02",
+  "virusScanUrl": "https://www.virustotal.com/gui/file/5c6f8cc1c560a9d68c21baa58712fb222564a2face36f6edddee1d826e4018ea"
 }
