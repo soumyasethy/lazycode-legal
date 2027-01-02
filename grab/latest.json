@@ -1,15 +1,14 @@
 {
-  "versionCode": 81,
-  "versionName": "0.9.52",
+  "versionCode": 82,
+  "versionName": "0.9.53",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Settings has a search box: type a word to find any setting.",
-    "Sign in with Google in Grab Pro now works while Open blocked sites is on.",
-    "Sites that showed \"Application error\" when a video was opened now play."
+    "A stream that arrives empty now says so, instead of saving a tiny file as finished.",
+    "Streams whose first request is dropped by the site are read again, so their qualities show."
   ],
   "certSha256": "3F:24:E3:2F:A7:65:AB:95:AF:7D:6C:10:A1:D0:3A:F3:E7:5A:FE:C8:A4:F2:19:12:CD:0F:FA:32:46:41:8D:6C",
-  "size": 97061236,
+  "size": 97065332,
   "date": "2027-01-02",
-  "virusScanUrl": "https://www.virustotal.com/gui/file/745e89a693161dcf783f44bbee19755d10d1e47336726bc0368669b5fec0c9ca"
+  "virusScanUrl": "https://www.virustotal.com/gui/file/636657f32e8283bf9177bf0d47b8a4e48ae9a4a1600f1c89358c2573d9d63804"
 }
