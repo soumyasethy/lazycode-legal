@@ -1,16 +1,15 @@
 {
-  "versionCode": 79,
-  "versionName": "0.9.50",
+  "versionCode": 80,
+  "versionName": "0.9.51",
   "minVersionCode": 0,
   "minEngine": 150,
   "notes": [
-    "Auto scroll: Shorts, Reels and other swipe feeds move to the next video by themselves, in Grab it and over other apps.",
-    "Previous, Auto scroll and Next now sit beside the address bar, so the video keeps the whole screen.",
-    "Blocked sites open more reliably: Secure DNS now also works when you arrive from a search result.",
-    "The floating Grab it button is easier to turn on, with a spoken guide (Samsung phones too), and you can size it, tuck it at the edge or drop it anywhere."
+    "Floating button: a clear notice about Android's Accessibility service, with Agree, before you turn it on.",
+    "The turn-on guide now opens the right Settings page on every phone, not only Samsung.",
+    "Scheduled downloads no longer need a special alarm permission. To start exactly on time, allow Alarms & reminders for Grab it in Settings."
   ],
   "certSha256": "3F:24:E3:2F:A7:65:AB:95:AF:7D:6C:10:A1:D0:3A:F3:E7:5A:FE:C8:A4:F2:19:12:CD:0F:FA:32:46:41:8D:6C",
-  "size": 97044852,
+  "size": 97057140,
   "date": "2027-01-02",
-  "virusScanUrl": "https://www.virustotal.com/gui/file/5c6f8cc1c560a9d68c21baa58712fb222564a2face36f6edddee1d826e4018ea"
+  "virusScanUrl": "https://www.virustotal.com/gui/file/e2b6ddda566216942089ffa32e869c999a5e4f68ad2b7498ac44543227777ed4"
 }
